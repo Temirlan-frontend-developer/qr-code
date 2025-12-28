@@ -1,0 +1,48 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid lightseagreen;
+}
+
+.link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 170px;
+  height: 25px;
+  border: 2px solid lightseagreen;
+  border-radius: 10px;
+  text-decoration: none;
+  color: lightseagreen;
+  transition: all 0.3s ease;
+}
+
+.link:hover {
+  background-color: lightblue;
+  color: #000;
+}
+
+.title {
+  color: lightseagreen;
+  margin: 0;
+}
+
+.linksWrapper {
+  display: flex;
+  gap: 40px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.link.active {
+  background-color: lightseagreen;
+  color: #fff;
+}
