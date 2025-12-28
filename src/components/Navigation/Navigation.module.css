@@ -33,11 +33,6 @@
 
 .linksWrapper {
   display: flex;
-  gap: 40px;
-}
-
-.column {
-  display: flex;
   flex-direction: column;
   gap: 10px;
 }
